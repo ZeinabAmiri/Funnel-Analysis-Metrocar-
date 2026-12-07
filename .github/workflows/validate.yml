@@ -1,0 +1,20 @@
+name: Validate Metrocar aggregate exports
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check funnel, ride counts and hourly aggregates
+        run: python analysis/validate_data.py

@@ -1,0 +1,23 @@
+# Local credentials and config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*secret*
+*credential*
+.SQLhistory
+
+# Local tooling
+__pycache__/
+*.pyc
+.venv/
+.Rhistory
+.DS_Store
+
+# Local raw database exports and old documents with embedded credentials
+data/raw/
+raw/
+SQL Codes.docx
+Funnel SQL Codes.docx
+Funnel SQL Codes.pdf
